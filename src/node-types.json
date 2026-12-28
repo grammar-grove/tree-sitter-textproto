@@ -29,6 +29,7 @@
   {
     "type": "comment",
     "named": true,
+    "extra": true,
     "fields": {}
   },
   {
@@ -181,6 +182,7 @@
   {
     "type": "message",
     "named": true,
+    "root": true,
     "fields": {},
     "children": {
       "multiple": true,

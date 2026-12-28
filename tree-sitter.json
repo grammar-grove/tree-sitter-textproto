@@ -1,0 +1,29 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "textproto",
+      "camelcase": "Textproto",
+      "scope": "source.textproto",
+      "path": ".",
+      "file-types": ["textproto"],
+      "highlights": "queries/highlights.scm",
+      "folds": "queries/folds.scm",
+      "indents": "queries/indents.scm",
+      "injection-regex": "^textproto$"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "ISC AND MIT",
+    "description": "Protocol buffer text format (textproto) grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "Porter Haet"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/grammar-grove/tree-sitter-textproto"
+    }
+  }
+}

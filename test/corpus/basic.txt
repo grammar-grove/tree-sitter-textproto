@@ -1,0 +1,44 @@
+==================
+scalar field
+==================
+
+name: "value"
+
+---
+
+(message
+  (field
+    (scalar_field
+      (field_name
+        (identifier))
+      (scalar_value
+        (string
+          (double_string
+            (double_string_contents)))))))
+
+==================
+nested message
+==================
+
+items {
+  count: 2
+}
+
+---
+
+(message
+  (field
+    (message_field
+      (field_name
+        (identifier))
+      (message_value
+        (open_squiggly)
+        (message
+          (field
+            (scalar_field
+              (field_name
+                (identifier))
+              (scalar_value
+                (number
+                  (dec_int))))))
+        (close_squiggly)))))
